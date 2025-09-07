@@ -1,0 +1,157 @@
+{
+  "info": {
+    "_postman_id": "11111111-2222-3333-4444-555555555555",
+    "name": "api-books",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Book",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "Clean Architecture",
+              "type": "text"
+            },
+            {
+              "key": "author",
+              "value": "Robert C. Martin",
+              "type": "text"
+            },
+            {
+              "key": "genre",
+              "value": "Software",
+              "type": "text"
+            },
+            {
+              "key": "year",
+              "value": "2017",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://{{host}}:{{port}}/books",
+          "host": [
+            "{{host}}"
+          ],
+          "port": "{{port}}",
+          "path": [
+            "books"
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Books",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://{{host}}:{{port}}/books",
+          "host": [
+            "{{host}}"
+          ],
+          "port": "{{port}}",
+          "path": [
+            "books"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get One Book",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://{{host}}:{{port}}/book/1",
+          "host": [
+            "{{host}}"
+          ],
+          "port": "{{port}}",
+          "path": [
+            "book",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Update Book",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "The Pragmatic Programmer (20th Anniversary)",
+              "type": "text"
+            },
+            {
+              "key": "author",
+              "value": "Andrew Hunt & David Thomas",
+              "type": "text"
+            },
+            {
+              "key": "genre",
+              "value": "Software",
+              "type": "text"
+            },
+            {
+              "key": "year",
+              "value": "2019",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://{{host}}:{{port}}/book/2",
+          "host": [
+            "{{host}}"
+          ],
+          "port": "{{port}}",
+          "path": [
+            "book",
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Delete Book",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://{{host}}:{{port}}/book/2",
+          "host": [
+            "{{host}}"
+          ],
+          "port": "{{port}}",
+          "path": [
+            "book",
+            "2"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "host",
+      "value": "127.0.0.1"
+    },
+    {
+      "key": "port",
+      "value": "8000"
+    }
+  ]
+}
